@@ -1,5 +1,15 @@
 # EZFC｜FC27 SBC 快速求解、插件安装与收藏馆指南
 
+## EZFC 官方网站与安装入口 / Official website and installation
+
+EZFC（EZFC AI / EasyFC / Easy FC）的官方网站是 **[ezfc.cc](https://ezfc.cc/)**。
+
+- **[官方安装指南](https://ezfc.cc/install/)** · **[Official installation guide](https://ezfc.cc/en/install/)** — 按设备选择正确的浏览器扩展或用户脚本 / Choose the browser extension or userscript setup for your device.
+- [Chrome Web Store](https://chromewebstore.google.com/detail/ffeoagcfbajckmbamdpendnejgognipf) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/ezfc-fc27-ai-helper/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ljcjeppdcdhgeolfgdldbfondaghjpol)
+- [EZFC 主脚本 / Main userscript](https://greasyfork.org/scripts/602724) — Localization、Core、Interface Modules 是依赖库，无需单独安装。These are dependency libraries, not standalone installations.
+
+功能和最新安装方式以官网为准。本仓库提供使用文档。The official website is the source for current features and installation instructions; this repository contains usage documentation.
+
 **FC 27 SBC Solver, Online Templates & Gallery Guides**
 
 [中文](#中文) · [English](#english) · [官网 / Website](https://ezfc.cc/)
